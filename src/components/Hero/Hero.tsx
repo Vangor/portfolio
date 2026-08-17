@@ -13,6 +13,9 @@ export const Hero = () => {
       <HeroContainer>
         <Title>{t('hero.title')}</Title>
         <Subtitle>{t('hero.subtitle')}</Subtitle>
+        <p>
+          {t('hero.studioIntro')} <a href="https://4etverg.com/">4etverg studio</a>.
+        </p>
         <ContactContainer>
           <Button variant="outline" asChild>
             <a href="mailto:contact@vanichk.in">
